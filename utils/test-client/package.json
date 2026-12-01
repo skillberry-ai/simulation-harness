@@ -26,7 +26,7 @@
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-react": "^7.34.0",
     "prettier": "^3.3.0",
-    "react-router": "^8.3.0",
+    "react-router": "^8.5.3",
     "typescript": "^5.5.0",
     "vitest": "^5.0.5"
   },
