@@ -17,7 +17,7 @@
     "@rjsf/validator-ajv8": "^5.18.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "react-router": "^8.3.0",
+    "react-router": "^8.5.3",
     "yaml": "^2.9.0",
     "zustand": "^4.5.0"
   },
